@@ -1,0 +1,13 @@
+node_modules/
+.venv/
+__pycache__/
+*.pyc
+dist/
+.env
+audit_chain.json
+access_visitors.jsonl
+logs/
+evidence_vault/
+kms_keys/
+*.docx
+*.png
