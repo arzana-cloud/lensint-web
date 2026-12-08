@@ -11,3 +11,7 @@ evidence_vault/
 kms_keys/
 *.docx
 *.png
+*.zip
+models/lensint-ai-detector/model.safetensors
+models/lensint-ai-detector/pytorch_model.bin
+models/lensint-ai-detector/*.onnx.data

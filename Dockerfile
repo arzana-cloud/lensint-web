@@ -29,6 +29,7 @@ ENV HOME=/home/app \
 RUN useradd --create-home --uid 10001 app && chown app:app /app
 
 COPY --chown=app:app backend/ ./
+COPY --chown=app:app models/ ./models/
 COPY --from=frontend-builder --chown=app:app /app/frontend/dist ./static
 
 RUN mkdir -p evidence_vault kms_keys \
